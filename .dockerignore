@@ -1,0 +1,9 @@
+node_modules
+.next
+.vscode
+.DS_Store
+.env.local
+.env
+.env.*.local
+.git
+.gitignore
